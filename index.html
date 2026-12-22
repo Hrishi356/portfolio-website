@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hrishikesh B — Systems & 3D Interactive Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Hrishikesh B, B.Tech CSE student (Minor in Robotics & AI) at Marian Engineering College. Projects in Java desktop software and browser-based 3D multiplayer games."
+  />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient GPU-composited mesh background -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="mesh-orb mesh-orb--cyan"></div>
+    <div class="mesh-orb mesh-orb--amber"></div>
+    <div class="mesh-orb mesh-orb--violet"></div>
+    <div class="noise-overlay"></div>
+    <div class="subtle-grid"></div>
+  </div>
+
+  <!-- Floating glass navigation -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand pressable" data-magnetic="0.16">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2" />
+            <line x1="12" y1="22" x2="12" y2="12" />
+            <line x1="22" y1="8.5" x2="12" y2="12" />
+            <line x1="2" y1="8.5" x2="12" y2="12" />
+          </svg>
+        </span>
+        <span class="brand-text">HB</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#projects" class="nav-link pressable">Projects</a>
+        <a href="#skills" class="nav-link pressable">Skills</a>
+        <a href="#about" class="nav-link pressable">About</a>
+        <a href="#contact" class="nav-link pressable">Contact</a>
+      </div>
+
+      <a href="#contact" class="nav-cta pressable" data-magnetic="0.22">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Connect</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE · Robotics &amp; AI · Marian Engineering College</span>
+          </div>
+
+          <h1 class="hero-title" id="kinetic-title">
+            <span class="hero-line">
+              <span class="kinetic-word" data-depth="1.0">Hrishikesh</span>
+              <span class="kinetic-word kinetic-accent" data-depth="1.5">B</span>
+            </span>
+          </h1>
+
+          <p class="hero-tagline">
+            Building <span class="highlight-cyan">desktop systems</span> &amp;
+            <span class="highlight-amber">3D browser multiplayer games</span>
+          </p>
+
+          <p class="hero-subcopy">
+            CS undergrad working on structured Java/SQLite applications, real-time WebRTC physics games, and coursework in Robotics &amp; AI.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary pressable" data-magnetic="0.28">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/Hrishi356"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass pressable"
+              data-magnetic="0.24"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost pressable" data-magnetic="0.2">
+              <span>Contact</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Geometric Accent (Antigravity 3D Glass Prism) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbital-stage" id="orbital-stage">
+            <div class="orbital-ring orbital-ring--outer"></div>
+            <div class="orbital-ring orbital-ring--inner"></div>
+            <div class="prism-assembly">
+              <div class="cube-3d">
+                <div class="cube-face cube-front"></div>
+                <div class="cube-face cube-back"></div>
+                <div class="cube-face cube-right"></div>
+                <div class="cube-face cube-left"></div>
+                <div class="cube-face cube-top"></div>
+                <div class="cube-face cube-bottom"></div>
+              </div>
+            </div>
+            <div class="floating-node floating-node--cyan"></div>
+            <div class="floating-node floating-node--amber"></div>
+            <div class="hero-telemetry">
+              <span class="mono-label">CSE · 2024</span>
+              <span class="mono-divider"></span>
+              <span class="mono-label">TRIVANDRUM, IN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#projects" class="scroll-cue" aria-label="Scroll to Featured Projects">
+        <span class="scroll-cue__line"></span>
+        <span class="mono-label">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS (BENTO GRID) ==================== -->
+    <section id="projects" class="section scroll-reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">01 / PROJECTS</span>
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-desc">
+          Two main projects so far — a campus lab incident tracker in Java and a browser-based 3D co-op climbing game.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- AssetGuard (Large Precision Card) -->
+        <article class="bento-card bento-card--precision bento-span-7" data-tilt="5.5">
+          <div class="card-spotlight" aria-hidden="true"></div>
+          <div class="card-border-glow" aria-hidden="true"></div>
+          <div class="card-content">
+            <div class="card-top-row">
+              <div class="card-category category-cyan">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                <span>DESKTOP &amp; WEB DEMO · PBCST304</span>
+              </div>
+
+              <button
+                type="button"
+                class="status-badge status-badge--cyan pressable"
+                id="assetguard-status-btn"
+                title="Click to cycle sample lab status"
+              >
+                <span class="status-pulse status-pulse--cyan" id="assetguard-status-dot"></span>
+                <span id="assetguard-status-text">All Systems Nominal</span>
+              </button>
+            </div>
+
+            <div class="card-heading-group">
+              <h3 class="card-title">AssetGuard</h3>
+              <p class="card-subtitle">Lab Infrastructure Incident Management System</p>
+            </div>
+
+            <p class="card-body">
+              A centralized tracker for logging, assigning, and resolving computer lab hardware and software issues. Built with Core Java, MVC architecture, Java Swing, SQLite, and JDBC for the desktop app, alongside a web demo hosted on Vercel.
+            </p>
+
+            <!-- Compact interactive telemetry strip -->
+            <div class="precision-preview" aria-label="Sample AssetGuard incident monitor">
+              <div class="preview-header">
+                <span class="mono-label">SAMPLE STATUS</span>
+                <span class="mono-label preview-state" id="assetguard-ticket-id">LAB-ALL · 0 OPEN</span>
+              </div>
+              <div class="preview-bars" aria-hidden="true">
+                <div class="preview-metric">
+                  <span class="metric-label">Labs Online</span>
+                  <div class="metric-track"><div class="metric-fill metric-fill--cyan" id="ag-bar-1"></div></div>
+                </div>
+                <div class="preview-metric">
+                  <span class="metric-label">Resolved</span>
+                  <div class="metric-track"><div class="metric-fill metric-fill--blue" id="ag-bar-2"></div></div>
+                </div>
+                <div class="preview-metric">
+                  <span class="metric-label">SQLite Sync</span>
+                  <div class="metric-track"><div class="metric-fill metric-fill--emerald" id="ag-bar-3"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pill-row">
+              <span class="tech-pill">Core Java</span>
+              <span class="tech-pill">MVC</span>
+              <span class="tech-pill">Java Swing</span>
+              <span class="tech-pill">SQLite</span>
+              <span class="tech-pill">JDBC</span>
+              <span class="tech-pill">Vercel</span>
+            </div>
+
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn btn-cyan pressable"
+                data-case-study="assetguard"
+                data-magnetic="0.22"
+              >
+                <span>Case Study</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+
+              <a
+                href="https://assetguard-pbcst304-web-demo.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass-subtle pressable"
+                data-magnetic="0.16"
+              >
+                <span>Live Demo</span>
+              </a>
+
+              <a
+                href="https://github.com/Hrishi356/AssetGuard-PBCST304"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass-subtle pressable"
+                data-magnetic="0.16"
+              >
+                <span>Repo</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Compact Side Card: Focus Areas -->
+        <aside class="bento-card bento-card--compact bento-span-5" data-tilt="5">
+          <div class="card-spotlight" aria-hidden="true"></div>
+          <div class="card-border-glow" aria-hidden="true"></div>
+          <div class="card-content bento-stack">
+            <div class="card-top-row">
+              <div class="card-category category-neutral">
+                <span>WHAT I WORK WITH</span>
+              </div>
+              <span class="mono-label muted">2024 SCHEME</span>
+            </div>
+
+            <div class="snapshot-grid">
+              <div class="snapshot-item">
+                <span class="snapshot-value">MVC</span>
+                <span class="snapshot-label">Desktop Apps</span>
+              </div>
+              <div class="snapshot-item">
+                <span class="snapshot-value">3D</span>
+                <span class="snapshot-label">Three.js &amp; Rapier</span>
+              </div>
+              <div class="snapshot-item">
+                <span class="snapshot-value">P2P</span>
+                <span class="snapshot-label">WebRTC Co-op</span>
+              </div>
+              <div class="snapshot-item">
+                <span class="snapshot-value">R&amp;AI</span>
+                <span class="snapshot-label">Minor Track</span>
+              </div>
+            </div>
+
+            <div class="snapshot-footer">
+              <p class="card-body-sm">
+                Mostly splitting time between coursework projects in Java/SQLite and side experiments with browser 3D physics.
+              </p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Compact Side Card: How I Build -->
+        <aside class="bento-card bento-card--compact bento-span-5" data-tilt="5">
+          <div class="card-spotlight" aria-hidden="true"></div>
+          <div class="card-border-glow" aria-hidden="true"></div>
+          <div class="card-content bento-stack">
+            <div class="card-top-row">
+              <div class="card-category category-violet">
+                <span>APPROACH</span>
+              </div>
+              <span class="mono-label muted">NOTES</span>
+            </div>
+
+            <div class="craft-list">
+              <div class="craft-item">
+                <span class="craft-index">01</span>
+                <div>
+                  <div class="craft-title">Keep Layers Separate</div>
+                  <p class="craft-desc">Using MVC and clean repositories so UI changes don't break database logic.</p>
+                </div>
+              </div>
+              <div class="craft-item">
+                <span class="craft-index">02</span>
+                <div>
+                  <div class="craft-title">Ship Playable Demos</div>
+                  <p class="craft-desc">Putting projects on Vercel so anyone can click around without setting up a local build.</p>
+                </div>
+              </div>
+              <div class="craft-item">
+                <span class="craft-index">03</span>
+                <div>
+                  <div class="craft-title">Learn by Building</div>
+                  <p class="craft-desc">Picking up WebRTC, Rapier3D, and TypeScript directly inside small team and solo repos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- The Wurst Climb (Large Action Card) -->
+        <article class="bento-card bento-card--action bento-span-7" data-tilt="5.5">
+          <div class="card-spotlight" aria-hidden="true"></div>
+          <div class="card-border-glow" aria-hidden="true"></div>
+          <div class="card-content">
+            <div class="card-top-row">
+              <div class="card-category category-amber">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                </svg>
+                <span>BROWSER GAME · 3D CO-OP</span>
+              </div>
+
+              <button
+                type="button"
+                class="status-badge status-badge--amber pressable"
+                id="peak-state-btn"
+                title="Click to cycle gameplay states"
+              >
+                <span class="status-pulse status-pulse--amber" id="peak-state-dot"></span>
+                <span id="peak-state-text">Stamina: 100%</span>
+              </button>
+            </div>
+
+            <div class="card-heading-group">
+              <h3 class="card-title">The Wurst Climb</h3>
+              <p class="card-subtitle">Browser-Based 3D Co-op Climbing Physics Game</p>
+            </div>
+
+            <p class="card-body">
+              A goofy co-op climbing game inspired by PEAK, built with Three.js, Rapier3D physics, Trystero for serverless WebRTC multiplayer, and TypeScript/Vite. Manage stamina on ledges, ragdoll down the wall, outrun rising hot cheese, and revive teammates at campfires.
+            </p>
+
+            <!-- Feature highlights grid -->
+            <div class="feature-chips" aria-label="The Wurst Climb gameplay features">
+              <span class="feature-chip">Stamina Ledge Climbing</span>
+              <span class="feature-chip">Ragdoll Flopping</span>
+              <span class="feature-chip">Rising Hot Cheese</span>
+              <span class="feature-chip">Campfire Revives</span>
+              <span class="feature-chip">360° Camera Controls</span>
+            </div>
+
+            <!-- Interactive state preview -->
+            <div class="action-preview">
+              <div class="preview-header">
+                <span class="mono-label" id="peak-meter-label">STATE · GRIPPED</span>
+                <span class="mono-label preview-state-amber" id="peak-cheese-level">CHEESE: 14m</span>
+              </div>
+              <div class="stamina-track">
+                <div class="stamina-fill" id="peak-stamina-fill"></div>
+              </div>
+            </div>
+
+            <div class="pill-row">
+              <span class="tech-pill">Three.js</span>
+              <span class="tech-pill">Rapier3D</span>
+              <span class="tech-pill">Trystero (WebRTC)</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Vite</span>
+            </div>
+
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn btn-amber pressable"
+                data-case-study="wurstclimb"
+                data-magnetic="0.22"
+              >
+                <span>Case Study</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+
+              <a
+                href="https://the-wurst-climb.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass-subtle pressable"
+                data-magnetic="0.16"
+              >
+                <span>Live Demo</span>
+              </a>
+
+              <a
+                href="https://github.com/Hrishi356/the-wurst-climb"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass-subtle pressable"
+                data-magnetic="0.16"
+              >
+                <span>Repo</span>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-glass-subtle pressable"
+                id="peak-chaos-btn"
+                title="Trigger a ragdoll wobble on the card"
+              >
+                <span>Drop</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE TECH STACK ==================== -->
+    <section id="skills" class="section section--tight scroll-reveal" aria-label="Tech Stack and Skills">
+      <div class="section-header section-header--center">
+        <span class="section-eyebrow">02 / STACK</span>
+        <h2 class="section-title">Tools &amp; Technologies</h2>
+        <p class="section-desc">Languages, libraries, and tools I use across coursework and side projects.</p>
+      </div>
+
+      <div class="marquee-shell" role="region" aria-label="Scrolling technology pills">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>Java</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>Python</span>
+            <span class="skill-pill"><span class="skill-dot dot-blue"></span>TypeScript</span>
+            <span class="skill-pill"><span class="skill-dot dot-emerald"></span>Three.js</span>
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>Rapier3D</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>SQLite</span>
+            <span class="skill-pill"><span class="skill-dot dot-orange"></span>Git</span>
+            <span class="skill-pill"><span class="skill-dot dot-violet"></span>Robotics &amp; AI</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>MVC &amp; JDBC</span>
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>WebRTC / Trystero</span>
+          </div>
+          <!-- Duplicate group for seamless GPU-composited infinite loop -->
+          <div class="marquee-group" aria-hidden="true">
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>Java</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>Python</span>
+            <span class="skill-pill"><span class="skill-dot dot-blue"></span>TypeScript</span>
+            <span class="skill-pill"><span class="skill-dot dot-emerald"></span>Three.js</span>
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>Rapier3D</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>SQLite</span>
+            <span class="skill-pill"><span class="skill-dot dot-orange"></span>Git</span>
+            <span class="skill-pill"><span class="skill-dot dot-violet"></span>Robotics &amp; AI</span>
+            <span class="skill-pill"><span class="skill-dot dot-cyan"></span>MVC &amp; JDBC</span>
+            <span class="skill-pill"><span class="skill-dot dot-amber"></span>WebRTC / Trystero</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & EDUCATION ==================== -->
+    <section id="about" class="section scroll-reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">03 / BACKGROUND</span>
+        <h2 class="section-title">About &amp; Education</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="bento-card about-card" data-tilt="3.5">
+          <div class="card-spotlight" aria-hidden="true"></div>
+          <div class="card-border-glow" aria-hidden="true"></div>
+          <div class="card-content">
+            <h3 class="about-heading">Software coursework and browser 3D experiments.</h3>
+            <p class="card-body">
+              I'm Hrishikesh B, a Computer Science &amp; Engineering student at Marian Engineering College (B.Tech CSE, 2024 Scheme) with a Minor in Robotics &amp; AI.
+            </p>
+            <p class="card-body">
+              I like building practical team projects like lab incident trackers alongside smaller web experiments with Three.js, physics engines, and peer-to-peer multiplayer.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-side">
+          <div class="bento-card info-tile" data-tilt="4">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="card-border-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="mono-label accent-cyan-text">EDUCATION</span>
+              <h4 class="tile-title">Marian Engineering College</h4>
+              <p class="tile-meta">B.Tech in Computer Science &amp; Engineering · 2024 Scheme</p>
+              <span class="tile-badge">Minor in Robotics &amp; AI</span>
+            </div>
+          </div>
+
+          <div class="bento-card info-tile" data-tilt="4">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="card-border-glow" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="mono-label accent-amber-text">INTERESTS</span>
+              <h4 class="tile-title">Web &amp; Game Engineering</h4>
+              <p class="tile-meta">
+                Collaborative college projects, desktop Java/SQLite apps, browser-based 3D multiplayer games, and Robotics &amp; AI coursework.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CONTACT FOOTER ==================== -->
+  <footer id="contact" class="footer scroll-reveal">
+    <div class="footer-card">
+      <div class="footer-top">
+        <div>
+          <span class="section-eyebrow">04 / CONTACT</span>
+          <h2 class="footer-title">Get in touch.</h2>
+          <p class="footer-sub">Open to collaborating on software projects, game prototypes, or coursework.</p>
+        </div>
+
+        <div class="social-dock">
+          <button
+            type="button"
+            class="icon-btn pressable"
+            id="copy-email-btn"
+            data-email="hrishikeshb2007@gmail.com"
+            data-magnetic="0.34"
+            aria-label="Copy email address hrishikeshb2007@gmail.com"
+            title="Copy email: hrishikeshb2007@gmail.com"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </button>
+
+          <a
+            href="https://github.com/Hrishi356"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-btn pressable"
+            data-magnetic="0.34"
+            aria-label="GitHub profile"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/hrishikesh-b-650009399/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-btn pressable"
+            data-magnetic="0.34"
+            aria-label="LinkedIn profile"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-label muted">© 2026 HRISHIKESH B</span>
+        <span class="mono-label muted">MARIAN ENGINEERING COLLEGE · B.TECH CSE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="case-study-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-panel" id="modal-panel" role="document">
+      <div class="modal-header">
+        <div>
+          <div class="card-category category-cyan" id="modal-category">CASE STUDY</div>
+          <h3 class="modal-title" id="modal-title">AssetGuard</h3>
+        </div>
+        <button
+          type="button"
+          class="modal-close pressable"
+          id="close-case-study-modal"
+          aria-label="Close case study modal"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <section class="modal-section">
+          <h4 class="modal-section-title" id="modal-s1-title">01. Problem</h4>
+          <p id="modal-s1-body"></p>
+        </section>
+
+        <section class="modal-section">
+          <h4 class="modal-section-title" id="modal-s2-title">02. Architecture</h4>
+          <p id="modal-s2-body"></p>
+          <div class="arch-flow" id="modal-arch-flow" aria-label="Architecture flow"></div>
+        </section>
+
+        <section class="modal-section">
+          <h4 class="modal-section-title" id="modal-s3-title">03. Notes</h4>
+          <p id="modal-s3-body"></p>
+        </section>
+      </div>
+
+      <div class="modal-footer">
+        <div class="pill-row" id="modal-pills"></div>
+        <div class="modal-footer-actions">
+          <a
+            href="https://github.com/Hrishi356/AssetGuard-PBCST304"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-glass-subtle pressable"
+            id="modal-repo-link"
+          >
+            <span>GitHub Repo</span>
+          </a>
+          <a
+            href="https://assetguard-pbcst304-web-demo.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-cyan pressable"
+            id="modal-demo-link"
+            data-magnetic="0.2"
+          >
+            <span>Live Demo</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification for email copy -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="status-pulse status-pulse--cyan"></span>
+    <span id="toast-text">Email copied to clipboard</span>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
